@@ -13,7 +13,7 @@ A collection of frontend projects built while learning HTML5 and CSS3.
 
 ### 3. Mondrian Project
 - Recreated Mondrian's artwork using HTML5 and CSS Grid.
--[Preview](https://pratiksha-salve.github.io/html-css-practice/Mondrian%20Project/)
+- [Preview](https://pratiksha-salve.github.io/html-css-practice/Mondrian%20Project/)
 
 ## Technologies
 HTML5 · CSS3 · Flexbox · Git · GitHub Pages
