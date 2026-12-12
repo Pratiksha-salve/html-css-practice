@@ -15,10 +15,14 @@ A collection of frontend projects built while learning HTML5 and CSS3.
 - Recreated Mondrian's artwork using HTML5 and CSS Grid.
 - [Preview](https://pratiksha-salve.github.io/html-css-practice/Mondrian%20Project/)
 
+### 4. TinDog Landing Page
+- Responsive dog dating landing page built using Bootstrap 5.
+- [Preview](https://pratiksha-salve.github.io/html-css-practice/TinDog%20Project/)
+
 ## Technologies
-HTML5 · CSS3 · Flexbox · Git · GitHub Pages
+HTML5 · CSS3 · Flexbox · CSS Grid · Bootstrap 5 · Git · GitHub Pages
 
 ## About
-Aspiring Frontend Developer building practical projects to strengthen HTML and CSS skills.
+Aspiring Frontend Developer building practical projects to strengthen frontend development skills.
 
 More projects coming soon! 🚀
